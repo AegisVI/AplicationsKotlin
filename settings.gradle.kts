@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "AplicationsKotlin"
 include(":app")
+include(":ud2_tutorial2")
