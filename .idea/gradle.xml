@@ -10,6 +10,7 @@
           <set>
             <option value="$PROJECT_DIR$" />
             <option value="$PROJECT_DIR$/app" />
+            <option value="$PROJECT_DIR$/claisificacion_de_equipos" />
             <option value="$PROJECT_DIR$/ud2_tutorial2" />
           </set>
         </option>
